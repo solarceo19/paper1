@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoWind Paper 1</title>
+  <style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f5f9;color:#1b1f2a}
+    .hero{text-align:center;padding:90px 20px 70px;background:linear-gradient(to bottom,#eef2fb,#f4f5f9)}
+    .tag{color:#9b6b12;font-size:13px;letter-spacing:2px;font-weight:bold;margin-bottom:24px}
+    h1{max-width:1100px;margin:0 auto;font-size:58px;line-height:1.15;font-weight:800}
+    .subtitle{max-width:900px;margin:30px auto;color:#555;font-size:22px;line-height:1.7}
+    .buttons{margin-top:40px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+    .btn{text-decoration:none;padding:18px 34px;border-radius:999px;font-weight:bold;transition:.2s;font-size:18px}
+    .primary{background:#3d5db3;color:white;box-shadow:0 8px 24px rgba(61,93,179,.25)}
+    .secondary{border:2px solid #d7dbe8;background:white;color:#3d5db3}
+    .container{max-width:1180px;margin:0 auto;padding:60px 20px 100px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px}
+    .card{background:white;border-radius:28px;padding:34px;box-shadow:0 8px 30px rgba(0,0,0,.05)}
+    .card h2{margin-top:0;font-size:32px;margin-bottom:22px}
+    .card p{color:#444;line-height:1.9;font-size:18px}
+    .highlight{margin-top:25px;border-left:5px solid #3d5db3;padding:18px 20px;background:#f5f8ff;border-radius:14px;font-weight:600;line-height:1.7}
+    .info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+    .info-box{background:#f7f8fc;border-radius:18px;padding:18px}
+    .info-box strong{display:block;margin-bottom:8px;font-size:15px;color:#666}
+    .info-box span{font-size:18px}
+    .footer-box{margin-top:40px;background:#f7f1df;border-radius:22px;text-align:center;padding:28px;font-size:26px;font-weight:700;color:#3b2f11}
+    @media(max-width:768px){h1{font-size:40px}.subtitle{font-size:18px}.card h2{font-size:28px}}
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="tag">GEOWIND GEOMETRY SERIES · PAPER 1</div>
+    <h1>A Ten-Face Non-Edge-Sharing Wing Set on the Regular Icosahedron and a Decagonal Equatorial Balance</h1>
+    <div class="subtitle">
+      A geometric framework establishing a unique ten-face arrangement inside a regular icosahedron using non-edge-sharing constraints and golden-ratio-derived decagonal balance.
+    </div>
+    <div class="buttons">
+      <a class="btn primary" href="Geowind_paper1.pdf" target="_blank">📄 Download PDF</a>
+      <a class="btn secondary" href="https://zenodo.org/records/20053728" target="_blank">🔗 View on Zenodo</a>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="grid">
+      <div class="card">
+        <h2>Abstract</h2>
+        <p>This paper formalizes a ten-face non-edge-sharing triangular wing arrangement on a regular icosahedron under a pole-anchored geometric framework.</p>
+        <p>The study demonstrates that the pole-opposite edge midpoints generate a perfectly balanced regular decagon on the equatorial plane, leading to a closed-form geometric relationship involving the golden ratio.</p>
+        <div class="highlight">The framework introduces a reproducible geometric construction workflow suitable for CAD systems, computational geometry, and polyhedral energy structure research.</div>
+      </div>
+
+      <div class="card">
+        <h2>Paper Information</h2>
+        <div class="info-grid">
+          <div class="info-box"><strong>Author</strong><span>Young June Jeon</span></div>
+          <div class="info-box"><strong>Organization</strong><span>GeoWind</span></div>
+          <div class="info-box"><strong>Type</strong><span>Geometry Preprint</span></div>
+          <div class="info-box"><strong>Subject</strong><span>Metric Geometry</span></div>
+        </div>
+        <div class="highlight" style="margin-top:30px;">Submitted to Discrete &amp; Computational Geometry.</div>
+      </div>
+    </div>
+
+    <div class="footer-box">Geometry becomes structure. Structure becomes motion.</div>
+  </div>
+</body>
+</html>
